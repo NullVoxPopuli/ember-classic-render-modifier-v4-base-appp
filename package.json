@@ -84,5 +84,8 @@
   },
   "ember": {
     "edition": "octane"
+  },
+  "dependencies": {
+    "@ember/render-modifiers": "^4.0.0"
   }
 }
